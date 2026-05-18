@@ -12,6 +12,6 @@ app.conf.broker_url = settings.CELERY_BROKER_URL
 app.autodiscover_tasks()
 
 @app.task()
-def debag_task():
+def debug_task():
     time.sleep(5)
     print('Hello from debug_task')
